@@ -109,9 +109,16 @@ export function Hero() {
 
         <div className="relative z-10 h-full">
           <div
-            className="hero-reveal absolute inset-0 flex flex-col items-center justify-center gap-10"
+            className="hero-reveal absolute inset-0 flex flex-col items-center justify-center gap-5"
             style={{ opacity: 0 }}
           >
+            <p
+              className="text-amber font-semibold tracking-widest uppercase text-sm text-center"
+              style={{ textShadow: "none" }}
+            >
+              {property.tagline}
+            </p>
+
             <h1
               className="text-white font-bold tracking-tight text-center leading-[0.95]"
               style={{
@@ -121,6 +128,13 @@ export function Hero() {
             >
               {property.name}
             </h1>
+
+            <p
+              className="text-white text-lg text-center font-light tracking-wide"
+              style={{ textShadow: "none" }}
+            >
+              {property.subtitle}
+            </p>
 
             <div className="flex flex-col items-center gap-3">
               <a

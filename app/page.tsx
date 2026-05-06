@@ -8,6 +8,7 @@ import { Gallery } from "./components/Gallery";
 import { AttractionMap } from "./components/AttractionMap";
 import { Reviews } from "./components/Reviews";
 import { BookingCta } from "./components/BookingCta";
+import { LocationMap } from "./components/LocationMap";
 import { Footer } from "./components/Footer";
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
       <Marquee />
       <Description />
       <BookingCta />
+      <LocationMap />
       <AmenitiesGrid />
       <ScrubbingText />
       <Gallery />

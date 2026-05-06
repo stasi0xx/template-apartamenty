@@ -19,7 +19,8 @@ export const property = {
   // ----------------------------------------------------------
   name: "Pod Orzechem",
   location: "Chudzewo, Mazury",
-  tagline: "Miejsce, gdzie czas zwalnia.",
+  tagline: "Chudzewo",
+  subtitle: "Miejsce, gdzie czas zwalnia.",
   description:
     "Dom Wypoczynkowy Pod Orzechem w Chudzewie — z dala od zgiełku, wśród ciszy i zieleni Mazur.",
   narrative:
@@ -221,6 +222,16 @@ export const property = {
       suffix: "km od domku",
     },
   ],
+
+  // ----------------------------------------------------------
+  // LOKALIZACJA (mapa Google)
+  // ----------------------------------------------------------
+  map: {
+    query: "Chudzewo+53,+12-250+Barczewo,+Polska",
+    directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=Chudzewo+53,+12-250+Barczewo,+Polska",
+    address: "Chudzewo 53, 12-250 Barczewo",
+    region: "Warmia i Mazury, Polska",
+  },
 
   // ----------------------------------------------------------
   // KOPIE UI (CTA, nagłówki sekcji)
